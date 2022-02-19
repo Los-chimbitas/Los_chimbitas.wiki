@@ -167,48 +167,37 @@ Atributos de calidad: Disponibilidad, en todo momento.
 ![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/Diagrama_despliegue.png)
 ## Actas de trabajo en equipo
 
-\maketitle
-Fecha de entrega 11:59 Miercoles 13 de Febrero \hfill \break
-\begin{abstract}
+### Resumen
 Recuerden que no podemos repetir ASRs, por ende cuando cada uno termine uno o empieze uno, avise al grupo para que no se repitan ideas, intenten que sus historias de usuario extendidas cubran un requerimiento funcional que se quiera realizar. Por otro lado dado que no asistimos a la charla, defina que requerimiento funcional quiere cubrir (por ejemplo el agendador de citas con el psicologo). Para decidir esto guíese del padlet y pregunte a los otros grupos que quiere o que le parecio mejor al cliente.
-\end{abstract}
+### Juan David
+1.  4 ASRs prioritarios donde dos de estos tienen que ser uno de seguridad y otro de 	 Disponibilidad. El resto de los ASRs son de elección propia. 
+	Cada uno de los ARSs tienen que subirse a la herramienta de planeación, y por otro lado, cada ARS tiene que tener su DoD y DoR (evitar copy paste 
+ de las  que se pusieron de ejemplo, esto se especifica en el documento de trabajo).
+2. 2 Motivadores de negocio del cliente
+3. Hacer modelo de dominio (recuede que conforme se añadan historias de usuario nuevas el diagrama tiene que llevar más elementos, entonces intente cubrir la mayoria de casos)
+4. Para cada elemento de la entrega verificar en Bloque Neon el excel con la rubrica de cada uno de los elementos, con la intención de asegurar la mayor calidad posible (Excel llamado rubrica). Por otro lado, buscar el formato de entrega en la wiki, esta información se encuentra en Bloque Neon>>Sprint 1>>Entregables (si encuentra más información de como entregar avisar al grupo).
 
-\title{1. }
-Juan David
-\begin{enumerate}
-	\item 4 ASRs prioritarios donde dos de estos tienen que ser uno de seguridad y otro de 	 Disponibilidad. El resto de los ASRs son de elección propia. 
+### Erich Giusseppe
+1. 4 ASRs prioritarios donde dos de estos tienen que ser uno de mantenibilidad y otro  de Usabilidad. El resto de los ASRs son de elección propia.
 	Cada uno de los ARSs tienen que subirse a la herramienta de planeación, y por otro lado, cada ARS tiene que tener su DoD y DoR (evitar copy paste de las  que se pusieron de ejemplo, esto se especifica en el documento de trabajo).
-	\item 2 Motivadores de negocio del cliente
-	\item Hacer modelo de dominio (recuede que conforme se añadan historias de usuario nuevas el diagrama tiene que llevar más elementos, entonces intente cubrir la mayoria de casos)
-	\item  Para cada elemento de la entrega verificar en Bloque Neon el excel con la rubrica de cada uno de los elementos, con la intención de asegurar la mayor calidad posible (Excel llamado rubrica). Por otro lado, buscar el formato de entrega en la wiki, esta información se encuentra en Bloque Neon$>>$Sprint 1$>>$Entregables $($si encuentra más información de como entregar avisar al grupo$)$.
-\end{enumerate}
-\title{2. }
-Erich Giusseppe
-\begin{enumerate}
-	\item 4 ASRs prioritarios donde dos de estos tienen que ser uno de mantenibilidad y otro  de Usabilidad. El resto de los ASRs son de elección propia.
-	Cada uno de los ARSs tienen que subirse a la herramienta de planeación, y por otro lado, cada ARS tiene que tener su DoD y DoR (evitar copy paste de las  que se pusieron de ejemplo, esto se especifica en el documento de trabajo).
-	\item 2 Restricciones de negocio 
-	\item Hacer el modelo de despliegue (recuede que conforme se añadan historias de usuario nuevas el diagrama tiene que llevar más elementos, entonces intente cubrir la mayoria de casos)
-	\item  Para cada elemento de la entrega verificar en Bloque Neon el excel con la rubrica de cada uno de los elementos, con la intención de asegurar la mayor calidad posible (Excel llamado rubrica). Por otro lado, buscar el formato de entrega en la wiki, esta información se encuentra en Bloque Neon$>>$Sprint 1$>>$Entregables $($si encuentra más información de como entregar avisar al grupo$)$.
-\end{enumerate}
-\title{3. }
-Juan Felipe
-\begin{enumerate}
-	\item 4 ASRs prioritarios donde uno de estos tiene que ser de latencia. El resto de los ASRs son de elección propia.
+2. 2 Restricciones de negocio 
+3. Hacer el modelo de despliegue (recuede que conforme se añadan historias de usuario nuevas el diagrama tiene que llevar más elementos, entonces intente cubrir la mayoria de casos)
+4. Para cada elemento de la entrega verificar en Bloque Neon el excel con la rubrica de cada uno de los elementos, con la intención de asegurar la mayor calidad posible (Excel llamado rubrica). Por otro lado, buscar el formato de entrega en la wiki, esta información se encuentra en Bloque Neon>>Sprint 1>>Entregables (si encuentra más información de como entregar avisar al grupo$)$.
+
+### Juan Felipe
+1. 4 ASRs prioritarios donde uno de estos tiene que ser de latencia. El resto de los ASRs son de elección propia.
 	Cada uno de los ARSs tienen que subirse a la herramienta de planeación, y por otro lado, cada ARS tiene que tener su DoD y DoR(evitar copy paste de las  que se pusieron de ejemplo, esto se especifica en el documento de trabajo).
-	\item Realizar el modelo de contexto (recuede que conforme se añadan historias de usuario nuevas el diagrama tiene que llevar más elementos, entonces intente cubrir la mayoria de casos)
-	\item Realizar las actas de trabajo en equipo 
-	\item  Para cada elemento de la entrega verificar en Bloque Neon el excel con la rubrica de cada uno de los elementos, con la intención de asegurar la mayor calidad posible (Excel llamado rubrica). Por otro lado, buscar el formato de entrega en la wiki, esta información se encuentra en Bloque Neon$>>$Sprint 1$>>$Entregables $($si encuentra más información de como entregar avisar al grupo$)$.
-\end{enumerate}
-\title{4. }
-Juan Sergio
-\begin{enumerate}
-	\item 4 ASRs prioritarios donde dos de estos tienen que ser uno de desempeño y otro de Escabilidad. El resto de los ASRs son de elección propia.
+2. Realizar el modelo de contexto (recuede que conforme se añadan historias de usuario nuevas el diagrama tiene que llevar más elementos, entonces intente cubrir la mayoria de casos)
+3. Realizar las actas de trabajo en equipo 
+4. Para cada elemento de la entrega verificar en Bloque Neon el excel con la rubrica de cada uno de los elementos, con la intención de asegurar la mayor calidad posible (Excel llamado rubrica). Por otro lado, buscar el formato de entrega en la wiki, esta información se encuentra en Bloque Neon>>Sprint 1>>Entregables (si encuentra más información de como entregar avisar al grupo$)$.
+
+### Sergio
+1. 4 ASRs prioritarios donde dos de estos tienen que ser uno de desempeño y otro de Escabilidad. El resto de los ASRs son de elección propia.
 	Cada uno de los ARSs tienen que subirse a la herramienta de planeación, y por otro lado, cada ARS tiene que tener su DoD y DoR(evitar copy paste de las  que se pusieron de ejemplo, esto se especifica en el documento de trabajo).
-	\item 2 Restricciones de tecnologia
-	\item Hacer el modelo de componentes (recuede que conforme se añadan historias de usuario nuevas el diagrama tiene que llevar más elementos, entonces intente cubrir la mayoria de casos)
-	\item  Para cada elemento de la entrega verificar en Bloque Neon el excel con la rubrica de cada uno de los elementos, con la intención de asegurar la mayor calidad posible (Excel llamado rubrica). Por otro lado, buscar el formato de entrega en la wiki, esta información se encuentra en Bloque Neon$>>$Sprint 1$>>$Entregables $($si encuentra más información de como entregar avisar al grupo$)$.
-\end{enumerate}
+2. 2 Restricciones de tecnologia
+3. Hacer el modelo de componentes (recuede que conforme se añadan historias de usuario nuevas el diagrama tiene que llevar más elementos, entonces intente cubrir la mayoria de casos)
+4. Para cada elemento de la entrega verificar en Bloque Neon el excel con la rubrica de cada uno de los elementos, con la intención de asegurar la mayor calidad posible (Excel llamado rubrica). Por otro lado, buscar el formato de entrega en la wiki, esta información se encuentra en Bloque Neon>>Sprint 1>>Entregables (si encuentra más información de como entregar avisar al grupo).
+
 
 
 
