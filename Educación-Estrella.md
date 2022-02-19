@@ -1,5 +1,5 @@
 ![alt text](http://educacionestrella.com/wp-content/uploads/2022/01/Logo-Estrella-2022-1.png)
-![alt text](http://educacionestrella.com/wp-content/uploads/2022/01/Diagrama-en-blanco.png)
+
 
 # Arquitectura y Diseño de Software 
 ## Los Chimbitas
@@ -159,11 +159,10 @@ Atributos de calidad: Disponibilidad, en todo momento.
 
 ![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/WhatsApp%20Image%202022-02-18%20at%2010.49.59%20PM.jpeg)
 
-
 ![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/ComponentesSiu.jpg)
 
 ## Modelo de Despliegue
-
+![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/2022/01/Diagrama-en-blanco.png)
 ## Actas de trabajo en equipo
 
 
