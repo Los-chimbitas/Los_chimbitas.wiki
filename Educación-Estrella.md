@@ -105,7 +105,7 @@ El front de educación Estrella debe estar desarrollado en Wordpress.
 
 ## Modelo de Componentes
 
-(ComponentesSiu.jpg)
+![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/ComponentesSiu.jpg)
 
 ## Modelo de Despliegue
 
