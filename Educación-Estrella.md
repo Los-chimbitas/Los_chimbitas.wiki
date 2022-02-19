@@ -162,7 +162,7 @@ Atributos de calidad: Disponibilidad, en todo momento.
 ![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/ComponentesSiu.jpg)
 
 ## Modelo de Despliegue
-![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/2022/01/Diagrama_despliegue.png)
+![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/Diagrama_despliegue.png)
 ## Actas de trabajo en equipo
 
 
