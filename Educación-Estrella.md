@@ -88,6 +88,8 @@ El grupo de los chimbitas establece esta serie de reglas para el trabajo en grup
 ## Motivadores de negocio del cliente
 
 ## Restricciones de negocio
+El sistema debe ser completado en un tiempo de 6 meses por un equipo de 4 estudiantes (nosotros).
+
 
 ## Restricciones de tecnología
 
