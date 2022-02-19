@@ -101,6 +101,8 @@ El front de educación Estrella debe estar desarrollado en Wordpress.
 
 ## Modelo de Contexto
 
+![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/Diagrama%20de%20contexto.png)
+
 ## Modelo de Dominio
 
 ## Modelo de Componentes
