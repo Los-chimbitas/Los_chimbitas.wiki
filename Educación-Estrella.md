@@ -83,6 +83,27 @@ El grupo de los chimbitas establece esta serie de reglas para el trabajo en grup
 
 * Desarrolladores
 
+## Motivadores de negocio del cliente
+
+## Restricciones de Negocio
+
+## Restricciones de tecnología
+
+## DoD
+
+## DoR
+
+## ASRs
+
+## Modelo de Contexto
+
+## Modelo de Dominio
+
+## Modelo de Componentes
+
+## Modelo de Despliegue
+
+## Actas de trabajo en equipo
 
 
 
