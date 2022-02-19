@@ -63,6 +63,25 @@ El grupo de los chimbitas establece esta serie de reglas para el trabajo en grup
 
 ## Stakeholders
 
+* Estudiantes
+
+* Inversionistas
+
+* Universidades
+
+* Profesores
+
+* Codeudores
+
+* Mentores
+
+* Psicólogos
+
+* Analistas
+
+* Empresas
+
+* Desarrolladores
 
 
 
