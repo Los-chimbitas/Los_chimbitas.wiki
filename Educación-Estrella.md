@@ -85,9 +85,13 @@ El grupo de los chimbitas establece esta serie de reglas para el trabajo en grup
 
 ## Motivadores de negocio del cliente
 
-## Restricciones de Negocio
+## Restricciones de negocio
 
 ## Restricciones de tecnología
+
+El sistema debe aprovechar la estructura actual desarrollada, apalancándose sobre las alternativas de escalabilidad que ofrece el mercado, albergándose en la nube en todo momento, idealmente en AWS para ser de fácil integración con la estructura actual.
+
+El front de educación Estrella debe estar desarrollado en Wordpress.
 
 ## DoD
 
@@ -100,6 +104,8 @@ El grupo de los chimbitas establece esta serie de reglas para el trabajo en grup
 ## Modelo de Dominio
 
 ## Modelo de Componentes
+
+
 
 ## Modelo de Despliegue
 
