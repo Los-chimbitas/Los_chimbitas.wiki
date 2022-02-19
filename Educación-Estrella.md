@@ -88,7 +88,8 @@ El grupo de los chimbitas establece esta serie de reglas para el trabajo en grup
 ## Motivadores de negocio del cliente
 
 ## Restricciones de negocio
-El sistema debe ser completado en un tiempo de 6 meses por un equipo de 4 estudiantes (nosotros).
+1. El despliegue del desarrollo no debe superar la cifra de 15 mil dólares anuales. 
+2. El sistema debe ser completado en un tiempo de 6 meses por un equipo de 4 estudiantes (nosotros).
 
 
 ## Restricciones de tecnología
