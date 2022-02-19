@@ -158,6 +158,8 @@ Atributos de calidad: Disponibilidad, en todo momento.
 
 ## Modelo de Dominio
 
+![]https://github.com/Los-chimbitas/Los_chimbitas/blob/main/Diagrama%20de%20dominio.png
+
 ## Modelo de Componentes
 
 ![](https://github.com/Los-chimbitas/Los_chimbitas/blob/main/WhatsApp%20Image%202022-02-18%20at%2010.49.59%20PM.jpeg)
