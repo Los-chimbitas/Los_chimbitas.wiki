@@ -99,79 +99,40 @@ El front de educación Estrella debe estar desarrollado en Wordpress.
 
 ## ASRs
 
-Erich Giusseppe :
+1. Yo como estudiante estrella, dado que se está en un ambiente normal, cuando quiera acceder a la sección de los horarios para inscribir cursos básicos de manejo del tiempo o estrategias de estudio de la página web, quiero que se desplieguen los cursos en organización de menú vertical. Esto debe suceder en menos de 3 segundos. Atributos de calidad: Usabilidad, dado que estamos hablando de la facilidad que el Estudiante estrella va a tener a la hora de intentar acceder a los cursos básicos de estudiante. Desempeño, dado que hablamos de un tiempo específico de respuesta a la request.
 
-ASRs:
-
-1. Yo como estudiante estrella, dado que se está en un ambiente normal, cuando quiera acceder a la sección de los horarios para inscribir cursos básicos de manejo del tiempo o estrategias de estudio de la página web, quiero que se desplieguen los cursos en organización de menú vertical. Esto debe suceder en menos de 3 segundos.
- 
-Atributos de calidad: Usabilidad, dado que estamos hablando de la facilidad que el Estudiante estrella va a tener a la hora de intentar acceder a los cursos básicos de estudiante. Desempeño, dado que hablamos de un tiempo específico de respuesta a la request
-
-2. Yo como Analista de datos, dado que se está en un ambiente normal, cuando acceda a un estudiante, quiero ser capaz de ver analiticas del estudiante como gráficas de notas vs tiempo y acceso a recursos ofrecidos por educación estrella (aliados como por ejemplo plataformas como platzi o coursera). Esto debe suceder en menos de 4 segundos.
+2. Yo como Analista de datos, dado que se está en un ambiente normal, cuando acceda a un estudiante, quiero ser capaz de ver analíticas del estudiante como gráficas de notas vs tiempo y acceso a recursos ofrecidos por educación estrella (aliados como por ejemplo plataformas como platzi o coursera). Esto debe suceder en menos de 4 segundos.
 
 3. Yo como Analista de datos , dado que se está en un ambiente normal, cuando quiera consultar información acerca del conjunto de estudiantes, quiero poder tener acceso a gráficas y recursos que me ayuden a segmentar a los estudiantes en diferentes categorías de interés, como podrían ser ranking de mejores estudiantes por promedio y ranking de mayor cantidad de recursos externos aprovechados (aliados como por ejemplo plataformas como platzi o coursera). Esto debe suceder en menos de 10 segundos.
 
-4. Yo como Analista de datos de educación estrella, dado que se está en un ambiente degradado, cuando quiera realizar mantenimiento a la página web (mantenimiento en cuanto a bases de datos, como por ejemplo la Reorganización y generación de estadísticas de base de datos) quiero poder tener acceso a la página web sin tráfico que represente una carga importante de datos para la página. Esto debe suceder un mes del año.
+4. Yo como Analista de datos de educación estrella, dado que se está en un ambiente degradado, cuando quiera realizar mantenimiento a la página web (mantenimiento en cuanto a bases de datos, como por ejemplo la Reorganización y generación de estadísticas de base de datos) quiero poder tener acceso a la página web sin tráfico que represente una carga importante de datos para la página. Esto debe suceder un mes del año. Atributos de calidad: Mantenibilidad, dado que se trata el tema de la accesibilidad del usuario y el tiempo de mantenimiento de la página, que sería 1 mes al año.
 
-Atributos de calidad: Mantenibilidad, dado que se trata el tema de la accesibilidad del usuario y el tiempo de mantenimiento de la página, que sería 1 mes al año.
-
-
-
-Juan David Diaz: 
-
-Funcionalidad a tratar ->  Vinculación laboral
-
-ASRs:
-
-1. Yo como estudiante beneficiario de educación estrella, logueado en la plataforma, quisiera poder consultar y aplicar a ofertas laborales acordes a mi perfil, teniendo a mi disposición  información relevante de la oferta, así como un historial de calificación de la empresa de otros usuarios de educación que hayan trabajado en ella, esto debe suceder en menos de 20 segundos.
+5. Yo como estudiante beneficiario de educación estrella, logueado en la plataforma, quisiera poder consultar y aplicar a ofertas laborales acordes a mi perfil, teniendo a mi disposición  información relevante de la oferta, así como un historial de calificación de la empresa de otros usuarios de educación que hayan trabajado en ella, esto debe suceder en menos de 20 segundos.
 	
-2. Yo como Empresa, estando registrada en el sistema, quiero poder publicar en la plataforma ofertas laborales, ingresando los datos básicos de la oferta, también quiero poder tener información de la publicación como la cantidad de visitas e información ingresada por de los aplicantes.
+6. Yo como Empresa, estando registrada en el sistema, quiero poder publicar en la plataforma ofertas laborales, ingresando los datos básicos de la oferta, también quiero poder tener información de la publicación como la cantidad de visitas e información ingresada por de los aplicantes.
 
-3. Yo como estudiante beneficiario de educación estrella, habiendo registrado mis datos y habiendo aplicado a una oferta, quiero que los datos de la aplicación a la oferta no sean comprometidos, y que los datos a los que acceden las empresas están limitados a los ingresados al aplicar a la oferta laboral en concreto. Esto debe suceder todo el tiempo desde que se aplica a la oferta.
+7. Yo como estudiante beneficiario de educación estrella, habiendo registrado mis datos y habiendo aplicado a una oferta, quiero que los datos de la aplicación a la oferta no sean comprometidos, y que los datos a los que acceden las empresas están limitados a los ingresados al aplicar a la oferta laboral en concreto. Esto debe suceder todo el tiempo desde que se aplica a la oferta.
 
+8. Yo como estudiante de educación estrella, quiero poder hacer consultas de las ofertas laborales, a lo largo de todo el año, teniendo prioridad las fechas en la que terminan e inician las vacaciones.
 
-4. Yo como estudiante de educación estrella, quiero poder hacer consultas de las ofertas laborales, a lo largo de todo el año, teniendo prioridad las fechas en la que terminan e inician las vacaciones.
+9. Yo, como estudiante Estrella, dado que se está en un ambiente normal, cuando necesite una prueba de vocación, quiero tener esta disponible y con un tiempo de respuesta corta para obtener el resultado, esto para ayudarme a reafirmar  mi decisión de carrera, para no cometer un error en el futuro y tener que gastar más dinero cambiándome de carrera. Esto me gustaría que no se demore más de 4 segundos en abrir.  Atributos de calidad: Latencia, ya que necesita tener un tiempo de respuesta rápido para saber el resultado de su prueba. Usabilidad, por que el estudiante necesita diligenciar la prueba.
 
-
-
-Juan Felipe Castro
-ASRs:
-
-Examen vocacional
-
-1. Yo, como estudiante Estrella, dado que se está en un ambiente normal, cuando necesite una prueba de vocación, quiero tener esta disponible y con un tiempo de respuesta corta para obtener el resultado, esto para ayudarme a reafirmar  mi decisión de carrera, para no cometer un error en el futuro y tener que gastar más dinero cambiándome de carrera. Esto me gustaría que no se demore más de 4 segundos en abrir. 
-Atributos de calidad:Latencia, ya que necesita tener un tiempo de respuesta rápido para saber el resultado de su prueba
-Usabilidad, por que el estudiante necesita diligenciar la prueba.
-
-Ser mentor Estrella
-
-2. Yo, como estudiante Estrella,en un ambiente normal, dado que se está en un ambiente normal, cuando quiera  aplicar a ser mentor Estrella, quiero poder tener una opción que me permita enviar todos los documentos de forma que no se demoren mas de 10 segundos en subir.
-Atributos de calidad:Usabilidad, por que el estudiante necesita diligenciar la aplicación
+10. Yo, como estudiante Estrella, en un ambiente normal, dado que se está en un ambiente normal, cuando quiera  aplicar a ser mentor Estrella, quiero poder tener una opción que me permita enviar todos los documentos de forma que no se demoren mas de 10 segundos en subir. Atributos de calidad: Usabilidad, por que el estudiante necesita diligenciar la aplicación
 Ser practicante dentro de Educación estrella
 
-Practicas en Estrella
+11. Yo, como estudiante estrella, en un ambiente normal, cuando quiera realizar mis practicas, quiero tener la opción dentro de la página para poder aplicar a una práctica dentro de la Fintech de educación estrella, teniendo así una remuneración o algún tipo de descuento en las cuotas de mi préstamo.
+Atributos de calidad: Usabilidad, por que el estudiante necesita diligenciar la aplicación.
 
-3. Yo, como estudiante estrella,en un ambiente normal, cuando quiera realizar mis practicas, quiero tener la opción dentro de la página para poder aplicar a una práctica dentro de la Fintech de educación estrella, teniendo así una remuneración o algún tipo de descuento en las cuotas de mi préstamo.
-Atributos de calidad:Usabilidad, por que el estudiante necesita diligenciar la aplicación.
-
-Educación financiera
-
-4. Yo, como estudiante Estrella, en un ambiente normal, cuando necesite asesoramiento financiero, quiero poder acceder a algún tipo de material que me ayude a tener una educación financiera para mi vida universitaria que me ayuden a mejorar mis finanzas. 
+12. Yo, como estudiante Estrella, en un ambiente normal, cuando necesite asesoramiento financiero, quiero poder acceder a algún tipo de material que me ayude a tener una educación financiera para mi vida universitaria que me ayuden a mejorar mis finanzas. 
 Atributos de calidad: Disponibilidad, en todo momento.
 
+13. Yo como estudiante estrella, dado que el sistema esté funcionando correctamente, cuando escojo la opción de “técnicas de estudio” en la página web, quiero poder consultar los consejos para distribución óptima del tiempo que se encuentran allí publicados. Esto debe suceder en menos de un segundo. (Desempeño ya que se espera una respuesta en un intervalo muy corto de tiempo).
 
-Sergio Andrés Molano
+14. Yo como estudiante estrella, dado que el sistema esté funcionando correctamente, cuando escojo la opción “citas con mentor” en la página web, quiero poder reservar una cita correctamente. El servicio debe estar disponible en cualquier momento del día. 
 
-ASRs:
+15. Yo como usuario de Educación Estrella, dado que el sistema esté funcionando bajo un ambiente saturado, cuando escojo la opción de iniciar onboarding en la página web, quiero poder realizar el proceso de onboarding sin fallos ni intermitencias en el sistema. Teniendo en cuenta que el sistema en un día normal recibe entre 2 y 20 solicitudes/día, dado el ambiente saturado, debe poder llegar a recibir entre 50 y 250 solicitudes/día. (Escalabilidad dado que el sistema debe poder soportar un aumento en las solicitudes cuando Educación Estrella se expanda internacionalmente).
 
-1. Yo como estudiante estrella, dado que el sistema esté funcionando correctamente, cuando escojo la opción de “técnicas de estudio” en la página web, quiero poder consultar los consejos para distribución óptima del tiempo que se encuentran allí publicados. Esto debe suceder en menos de un segundo. (Desempeño ya que se espera una respuesta en un intervalo muy corto de tiempo).
-
-2. Yo como estudiante estrella, dado que el sistema esté funcionando correctamente, cuando escojo la opción “citas con mentor” en la página web, quiero poder reservar una cita correctamente. El servicio debe estar disponible en cualquier momento del día. 
-
-3. Yo como usuario de Educación Estrella, dado que el sistema esté funcionando bajo un ambiente saturado, cuando escojo la opción de iniciar onboarding en la página web, quiero poder realizar el proceso de onboarding sin fallos ni intermitencias en el sistema. Teniendo en cuenta que el sistema en un día normal recibe entre 2 y 20 solicitudes/día, dado el ambiente saturado, debe poder llegar a recibir entre 50 y 250 solicitudes/día. (Escalabilidad dado que el sistema debe poder soportar un aumento en las solicitudes cuando Educación Estrella se expanda internacionalmente).
-
-4. Yo como analista financiero, dado que el sistema esté funcionando bajo un ambiente normal, cuando escojo la opción de calcular cambios en las tasas indexadas, quiero poder realizar los cálculos de manera correcta sin errores. Este cálculo debe poder realizarse en menos de 2 segundos. (Desempeño ya que se espera una respuesta en un intervalo muy corto de tiempo)
-
+16. Yo como analista financiero, dado que el sistema esté funcionando bajo un ambiente normal, cuando escojo la opción de calcular cambios en las tasas indexadas, quiero poder realizar los cálculos de manera correcta sin errores. Este cálculo debe poder realizarse en menos de 2 segundos. (Desempeño ya que se espera una respuesta en un intervalo muy corto de tiempo)
 
 ## Modelo de Contexto
 
