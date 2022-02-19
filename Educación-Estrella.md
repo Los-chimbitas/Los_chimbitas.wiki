@@ -7,7 +7,7 @@ Sergio Molano - 201814278
 
 Felipe Castro - 201818130
 
-Erich Soto - 
+Erich Soto - 201818220
 
 Juan Diaz - 
 
