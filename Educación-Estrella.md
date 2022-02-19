@@ -1,4 +1,6 @@
 ![alt text](http://educacionestrella.com/wp-content/uploads/2022/01/Logo-Estrella-2022-1.png)
+![alt text](http://educacionestrella.com/wp-content/uploads/2022/01/Diagrama-en-blanco.png)
+
 # Arquitectura y Diseño de Software 
 ## Los Chimbitas
 ***Integrantes***
