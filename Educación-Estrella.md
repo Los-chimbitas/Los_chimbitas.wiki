@@ -95,7 +95,20 @@ El front de educación Estrella debe estar desarrollado en Wordpress.
 
 ## DoD
 
+- Los modelos fueron realizados con éxito a partir del ASR
+- La ASR definen de manera realista los intereses de educación estrella
+- Se hizo revisión de la estructura de las ASR
+- Las historias de usuario cumplen las restricciones de educación estrella 
+- Las historias de usuario estimulan el mejoramiento de la calidad del programa de acompañamiento 
+
 ## DoR
+
+- La ASR presenta de forma adecuada los intereses de los clientes (Educación Estrella)
+- La ASR presentan relación con los atributos de calidad requeridos.
+- El modelo representa de forma adecuada el sistema que se quiere hacer 
+- La historia fue validada usando el modelo INVEST
+- Los representantes de Educación estrella han validado la ASR (con base interés y posibilidad)
+- Todos los miembros del grupo validaron la historia
 
 ## ASRs
 
